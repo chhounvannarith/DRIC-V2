@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+:root {
+  --brand-blue: #03409B;
+  --brand-blue-mid: #123C83;
+  --brand-red: #C71511;
+  --brand-gradient: linear-gradient(115deg, #03409B 0%, #123C83 48%, #C71511 100%);
+  --bg-light: #F4F7FC;
+  --bg-white: #FFFFFF;
+  --text-dark: #263449;
+  --border-hairline: #E5EAF3;
+}
+
+@layer base {
+  html {
+    font-family: 'Poppins', 'Kantumruy Pro', system-ui, -apple-system, sans-serif;
+    color: var(--text-dark);
+    background-color: var(--bg-light);
+    scroll-padding-top: 5.5rem;
+  }
+
+  html[lang="km"] {
+    font-family: 'Kantumruy Pro', 'Poppins', system-ui, -apple-system, sans-serif;
+    line-height: 1.75;
+  }
+
+  h1, h2, h3, h4 {
+    text-wrap: balance;
+  }
+}
+
+.brand-gradient-bg {
+  background: linear-gradient(115deg, #03409B 0%, #123C83 48%, #C71511 100%);
+}
+
+.brand-gradient-bar {
+  background: linear-gradient(90deg, #03409B 0%, #123C83 55%, #C71511 100%);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
