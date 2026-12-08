@@ -103,31 +103,22 @@ export const LeadershipSection: React.FC<LeadershipSectionProps> = ({ lang }) =>
                     key={dept.id}
                     type="button"
                     onClick={() => setSelectedDeptId(dept.id)}
-                    className={`text-left p-5 rounded-xl border transition-all duration-150 cursor-pointer flex flex-col justify-between ${
+                    className={`text-left p-5 rounded-xl border transition-all duration-150 cursor-pointer flex flex-col justify-center ${
                       active
                         ? 'bg-[#03409B] text-white border-[#03409B] shadow-md'
                         : 'bg-[#F4F7FC]/70 text-[#263449] border-[#E5EAF3] hover:border-[#03409B]/50 hover:bg-white'
                     }`}
                   >
-                    <div>
-                      <span
-                        className={`text-xs font-semibold tabular-nums block mb-2 ${
-                          active ? 'text-white/80' : 'text-[#C71511]'
-                        }`}
-                      >
-                        {dept.code}
-                      </span>
-                      <h4 className="text-sm sm:text-base font-bold leading-snug mb-2">
-                        {dept.name[lang]}
-                      </h4>
-                    </div>
-                    <p
-                      className={`text-xs leading-relaxed line-clamp-2 ${
-                        active ? 'text-white/85' : 'text-[#263449]/70'
+                    <span
+                      className={`text-xs font-semibold tabular-nums block mb-1.5 ${
+                        active ? 'text-white/80' : 'text-[#C71511]'
                       }`}
                     >
-                      {dept.mandate[lang]}
-                    </p>
+                      {dept.code}
+                    </span>
+                    <h4 className="text-sm sm:text-base font-bold leading-snug">
+                      {dept.name[lang]}
+                    </h4>
                   </button>
                 );
               })}

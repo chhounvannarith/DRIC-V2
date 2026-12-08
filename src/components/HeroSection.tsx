@@ -1,5 +1,5 @@
 import React from 'react';
-import { ArrowRight, BookOpenCheck, Building2, Clock, MapPin, Phone } from 'lucide-react';
+import { ArrowRight, BookOpenCheck } from 'lucide-react';
 import { Language } from '../types/institution';
 import { IMAGES, UI_COPY } from '../data/institutionData';
 import { SafeImage } from './SafeImage';
@@ -13,8 +13,6 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ lang }) => {
     const el = document.getElementById(id);
     if (el) el.scrollIntoView({ behavior: 'smooth' });
   };
-
-  const ribbonIcons = [Clock, MapPin, Building2, Phone];
 
   return (
     <section id="home" className="relative overflow-hidden bg-[#03409B]">
@@ -85,30 +83,6 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ lang }) => {
                 <span>{UI_COPY.hero.ctaSecondary[lang]}</span>
               </button>
             </div>
-          </div>
-        </div>
-      </div>
-
-      {/* Operational Info Strip (4-Column Full-Width Row Below Hero) */}
-      <div className="relative z-10 bg-white border-b border-[#E5EAF3]">
-        <div className="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 divide-y sm:divide-y-0 sm:divide-x divide-[#E5EAF3]">
-            {UI_COPY.hero.ribbon.map((item, idx) => {
-              const Icon = ribbonIcons[idx];
-              return (
-                <div key={idx} className="py-4 sm:px-5 first:sm:pl-0 last:sm:pr-0 flex items-start gap-3">
-                  <div className="w-9 h-9 rounded-lg bg-[#F4F7FC] border border-[#E5EAF3] flex items-center justify-center text-[#03409B] shrink-0 mt-0.5">
-                    <Icon className="w-4 h-4" />
-                  </div>
-                  <div className="min-w-0">
-                    <p className="text-xs font-medium text-[#263449]/65">{item.label[lang]}</p>
-                    <p className="text-sm font-semibold text-[#263449] tabular-nums truncate mt-0.5">
-                      {item.value[lang]}
-                    </p>
-                  </div>
-                </div>
-              );
-            })}
           </div>
         </div>
       </div>

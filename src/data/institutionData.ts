@@ -717,12 +717,12 @@ export const DEPARTMENTS: DepartmentDivision[] = [
     id: 'dept-6',
     code: 'DIV-06',
     name: {
-      en: '6. Military Research Division',
-      km: '៦. ផ្នែកស្រាវជ្រាវយោធា',
+      en: '6. Military Equipment Research Division',
+      km: '៦. ផ្នែកស្រាវជ្រាវយុទ្ធោបករណ៍យោធា',
     },
     head: {
-      en: 'Head of Military Research Division',
-      km: 'ប្រធានផ្នែកស្រាវជ្រាវយោធា',
+      en: 'Head of Military Equipment Research Division',
+      km: 'ប្រធានផ្នែកស្រាវជ្រាវយុទ្ធោបករណ៍យោធា',
     },
     mandate: {
       en: 'Researches, designs, prototypes, and modernizes defense equipment, tactical gear, and specialized military apparatus.',
