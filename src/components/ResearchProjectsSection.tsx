@@ -15,7 +15,7 @@ export const ResearchProjectsSection: React.FC<ResearchProjectsSectionProps> = (
   onSelectProject,
 }) => {
   return (
-    <section id="research" className="py-16 lg:py-24 bg-[#F4F7FC] border-b border-[#E5EAF3]">
+    <section id="research" className="py-12 bg-[#F4F7FC] border-b border-[#E5EAF3]">
       <div className="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="max-w-3xl mb-10">

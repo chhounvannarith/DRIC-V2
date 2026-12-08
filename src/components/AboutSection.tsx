@@ -30,7 +30,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ lang, onOpenCharter 
   ];
 
   return (
-    <section id="about" className="py-16 lg:py-24 bg-white border-b border-[#E5EAF3]">
+    <section id="about" className="m-0 py-12 bg-white border-b border-[#E5EAF3]">
       <div className="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
           {/* Left Column: Institutional Photography & Caption */}

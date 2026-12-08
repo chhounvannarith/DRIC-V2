@@ -52,7 +52,7 @@ export const VisionMissionSection: React.FC<VisionMissionSectionProps> = ({ lang
   ];
 
   return (
-    <section id="vision" className="py-16 lg:py-24 bg-[#F4F7FC] border-b border-[#E5EAF3]">
+    <section id="vision" className="py-12 bg-[#F4F7FC] border-b border-[#E5EAF3]">
       <div className="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl mb-12">
           <p className="text-xs font-semibold tracking-wider text-[#C71511] mb-2">

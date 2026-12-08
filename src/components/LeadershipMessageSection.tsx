@@ -10,7 +10,7 @@ interface LeadershipMessageSectionProps {
 
 export const LeadershipMessageSection: React.FC<LeadershipMessageSectionProps> = ({ lang }) => {
   return (
-    <section id="message" className="py-16 lg:py-24 bg-white border-b border-[#E5EAF3]">
+    <section id="message" className="py-12 bg-white border-b border-[#E5EAF3]">
       <div className="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl mb-12">
           <p className="text-xs font-semibold tracking-wider text-[#C71511] mb-2">

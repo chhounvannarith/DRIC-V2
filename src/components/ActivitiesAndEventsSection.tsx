@@ -17,7 +17,7 @@ export const ActivitiesAndEventsSection: React.FC<ActivitiesAndEventsSectionProp
   const otherActivities = ACTIVITIES.slice(1);
 
   return (
-    <section id="activities-events" className="py-16 lg:py-24 bg-white border-b border-[#E5EAF3]">
+    <section id="activities-events" className="py-12 bg-white border-b border-[#E5EAF3]">
       <div className="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="max-w-2xl mb-12">

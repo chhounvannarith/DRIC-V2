@@ -16,7 +16,7 @@ export const LeadershipSection: React.FC<LeadershipSectionProps> = ({ lang }) =>
   const selectedDept = DEPARTMENTS.find((d) => d.id === selectedDeptId) || DEPARTMENTS[0];
 
   return (
-    <section id="structure" className="py-16 lg:py-24 bg-[#F4F7FC] border-b border-[#E5EAF3]">
+    <section id="structure" className="py-12 bg-[#F4F7FC] border-b border-[#E5EAF3]">
       <div className="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
           <div className="max-w-2xl">
