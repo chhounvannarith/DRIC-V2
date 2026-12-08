@@ -56,9 +56,6 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ lang, onOpenCharter 
           {/* Right Column: About M.S.K. Narrative */}
           <div className="lg:col-span-7 flex flex-col justify-between">
             <div>
-              <p className="text-xs font-semibold tracking-wider text-[#C71511] mb-2">
-                {UI_COPY.sections.about.kicker[lang]}
-              </p>
               <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-[#03409B] tracking-tight mb-4">
                 {UI_COPY.sections.about.title[lang]}
               </h2>

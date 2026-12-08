@@ -32,7 +32,7 @@ export const Footer: React.FC<FooterProps> = ({ lang, onOpenLegal }) => {
     <footer className="bg-[#022459] text-white relative">
       <div className="h-1.5 w-full brand-gradient-bar" aria-hidden="true" />
 
-      <div className="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8 py-12">
+      <div className="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-0">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-6 border-b border-white/15">
           {/* Organization Identity */}
           <div className="lg:col-span-5">
@@ -145,7 +145,7 @@ export const Footer: React.FC<FooterProps> = ({ lang, onOpenLegal }) => {
 
         {/* Bottom Copyright & Legal */}
         <div className="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/65">
-          <p>
+          <p className="pb-6">
             © 2026 {UI_COPY.orgName[lang]}.{' '}
             {lang === 'en' ? 'All institutional rights reserved.' : 'រក្សាសិទ្ធិគ្រប់យ៉ាងដោយស្ថាប័ន។'}
           </p>
@@ -154,14 +154,14 @@ export const Footer: React.FC<FooterProps> = ({ lang, onOpenLegal }) => {
             <button
               type="button"
               onClick={() => onOpenLegal('privacy')}
-              className="hover:text-white transition-colors cursor-pointer"
+              className="hover:text-white transition-colors cursor-pointer pb-6"
             >
               {lang === 'en' ? 'Privacy Policy' : 'គោលការណ៍ឯកជនភាព'}
             </button>
             <button
               type="button"
               onClick={() => onOpenLegal('terms')}
-              className="hover:text-white transition-colors cursor-pointer"
+              className="hover:text-white transition-colors cursor-pointer pb-6"
             >
               {lang === 'en' ? 'Terms & Conditions' : 'លក្ខខណ្ឌប្រើប្រាស់'}
             </button>

@@ -19,9 +19,6 @@ export const ResearchProjectsSection: React.FC<ResearchProjectsSectionProps> = (
       <div className="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="max-w-3xl mb-10">
-          <p className="text-xs font-semibold tracking-wider text-[#C71511] mb-2">
-            {UI_COPY.sections.research.kicker[lang]}
-          </p>
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-[#03409B] tracking-tight">
             {UI_COPY.sections.research.title[lang]}
           </h2>
@@ -69,15 +66,12 @@ export const ResearchProjectsSection: React.FC<ResearchProjectsSectionProps> = (
                       onClick={() => onSelectProject(project)}
                       className="hover:bg-[#F4F7FC]/80 transition-colors cursor-pointer group align-top"
                     >
-                      <td className="py-5 px-6">
-                        <div className="flex items-start gap-3">
-                          <span className="w-9 h-9 rounded-lg bg-[#03409B]/10 text-[#03409B] flex items-center justify-center shrink-0 mt-0.5 group-hover:bg-[#03409B] group-hover:text-white transition-colors">
+                      <td className="py-5 px-6 align-middle">
+                        <div className="flex items-center gap-3">
+                          <span className="w-9 h-9 rounded-lg bg-[#03409B]/10 text-[#03409B] flex items-center justify-center shrink-0 group-hover:bg-[#03409B] group-hover:text-white transition-colors">
                             <Icon className="w-4 h-4" />
                           </span>
                           <div>
-                            <span className="text-[11px] font-semibold text-[#C71511] tabular-nums block mb-1">
-                              0{idx + 1} · {project.code}
-                            </span>
                             <div className="text-sm sm:text-base font-bold text-[#03409B] leading-snug">
                               {project.division[lang]}
                             </div>
@@ -122,9 +116,6 @@ export const ResearchProjectsSection: React.FC<ResearchProjectsSectionProps> = (
                     <Icon className="w-4 h-4" />
                   </span>
                   <div>
-                    <span className="text-[11px] font-semibold text-[#C71511] tabular-nums block mb-0.5">
-                      0{idx + 1} · {project.code}
-                    </span>
                     <h3 className="text-base font-bold text-[#03409B] leading-snug">
                       {project.division[lang]}
                     </h3>

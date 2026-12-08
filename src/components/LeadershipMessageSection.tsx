@@ -13,13 +13,10 @@ export const LeadershipMessageSection: React.FC<LeadershipMessageSectionProps> =
     <section id="message" className="py-12 bg-white border-b border-[#E5EAF3]">
       <div className="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl mb-12">
-          <p className="text-xs font-semibold tracking-wider text-[#C71511] mb-2">
-            {UI_COPY.sections.leadershipMessage.kicker[lang]}
-          </p>
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-[#03409B] tracking-tight">
             {UI_COPY.sections.leadershipMessage.title[lang]}
           </h2>
-          <p className="text-sm sm:text-base text-[#263449]/75 mt-2.5">
+          <p className="text-sm sm:text-base text-[#263449]/75 mt-2.5 pb-0">
             {UI_COPY.sections.leadershipMessage.subtitle[lang]}
           </p>
         </div>
@@ -43,7 +40,7 @@ export const LeadershipMessageSection: React.FC<LeadershipMessageSectionProps> =
           </div>
 
           {/* Formal Message Prose */}
-          <div className="lg:col-span-8 p-7 sm:p-10 lg:p-12 bg-white flex flex-col justify-between">
+          <div className="lg:col-span-8 pt-6 px-7 pb-7 sm:px-10 sm:pb-10 lg:px-12 lg:pb-12 bg-white flex flex-col justify-between">
             <div>
               {/* Pull Quote */}
               <div className="pb-6 mb-6 border-b border-[#E5EAF3]">

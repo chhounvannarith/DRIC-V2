@@ -20,9 +20,6 @@ export const LeadershipSection: React.FC<LeadershipSectionProps> = ({ lang }) =>
       <div className="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
           <div className="max-w-2xl">
-            <p className="text-xs font-semibold tracking-wider text-[#C71511] mb-2">
-              {UI_COPY.sections.leadership.kicker[lang]}
-            </p>
             <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-[#03409B] tracking-tight">
               {UI_COPY.sections.leadership.title[lang]}
             </h2>
@@ -109,13 +106,6 @@ export const LeadershipSection: React.FC<LeadershipSectionProps> = ({ lang }) =>
                         : 'bg-[#F4F7FC]/70 text-[#263449] border-[#E5EAF3] hover:border-[#03409B]/50 hover:bg-white'
                     }`}
                   >
-                    <span
-                      className={`text-xs font-semibold tabular-nums block mb-1.5 ${
-                        active ? 'text-white/80' : 'text-[#C71511]'
-                      }`}
-                    >
-                      {dept.code}
-                    </span>
                     <h4 className="text-sm sm:text-base font-bold leading-snug">
                       {dept.name[lang]}
                     </h4>
@@ -128,10 +118,7 @@ export const LeadershipSection: React.FC<LeadershipSectionProps> = ({ lang }) =>
             <div className="bg-[#F4F7FC] border border-[#E5EAF3] rounded-xl p-6 sm:p-7">
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-5 mb-5 border-b border-[#E5EAF3]">
                 <div>
-                  <span className="text-xs font-semibold text-[#C71511] tabular-nums">
-                    {selectedDept.code}
-                  </span>
-                  <h4 className="text-lg sm:text-xl font-bold text-[#03409B] mt-0.5">
+                  <h4 className="text-lg sm:text-xl font-bold text-[#03409B]">
                     {selectedDept.name[lang]}
                   </h4>
                 </div>

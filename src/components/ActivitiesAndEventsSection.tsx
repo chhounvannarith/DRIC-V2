@@ -21,13 +21,10 @@ export const ActivitiesAndEventsSection: React.FC<ActivitiesAndEventsSectionProp
       <div className="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
         <div className="max-w-2xl mb-12">
-          <p className="text-xs font-semibold tracking-wider text-[#C71511] mb-2">
-            {lang === 'en' ? '05 · Activities & Events' : '៥. សកម្មភាព និងព្រឹត្តិការណ៍'}
-          </p>
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-[#03409B] tracking-tight">
             {lang === 'en' ? 'Activities & Events' : 'សកម្មភាព និងព្រឹត្តិការណ៍'}
           </h2>
-          <p className="text-sm sm:text-base text-[#263449]/75 mt-2.5">
+          <p className="text-sm sm:text-base text-[#263449]/75 mt-2.5 pb-0">
             {lang === 'en'
               ? 'Technical workshops, research cooperation signings, cybersecurity trainings, and defense prototyping showcases.'
               : 'សិក្ខាសាលាបច្ចេកទេស កិច្ចសហប្រតិបត្តិការស្រាវជ្រាវ វគ្គបណ្តុះបណ្តាលជំនាញ និងវេទិកាបង្ហាញសមិទ្ធផលរបស់ ម.ស.ក.។'}

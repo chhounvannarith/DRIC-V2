@@ -55,9 +55,6 @@ export const VisionMissionSection: React.FC<VisionMissionSectionProps> = ({ lang
     <section id="vision" className="py-12 bg-[#F4F7FC] border-b border-[#E5EAF3]">
       <div className="max-w-[1380px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-2xl mb-12">
-          <p className="text-xs font-semibold tracking-wider text-[#C71511] mb-2">
-            {UI_COPY.sections.visionMission.kicker[lang]}
-          </p>
           <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-[#03409B] tracking-tight">
             {lang === 'en' ? 'Vision & Mission' : 'ចក្ខុវិស័យ និងបេសកកម្ម'}
           </h2>
