@@ -74,7 +74,13 @@ export const Header: React.FC<HeaderProps> = ({ lang, onToggleLang, onOpenSearch
               }}
               className="relative py-2 text-xs lg:text-[13px] font-medium text-[#263449] hover:text-[#03409B] transition-colors whitespace-nowrap shrink-0 after:absolute after:left-0 after:bottom-0 after:h-0.5 after:w-0 hover:after:w-full after:bg-[#C71511] after:transition-all after:duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#03409B] rounded-sm"
             >
-              {UI_COPY.nav[item.key][lang]}
+              {lang === 'km' && item.id === 'about'
+                ? 'អំពី ម.ស.ក'
+                : lang === 'km' && item.id === 'structure'
+                ? 'រចនាសម្ព័ន្ធ'
+                : lang === 'km' && item.id === 'contact'
+                ? 'ទំនាក់ទំនង'
+                : UI_COPY.nav[item.key][lang]}
             </a>
           ))}
         </nav>

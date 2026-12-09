@@ -1,7 +1,7 @@
 import React from 'react';
 import { Quote } from 'lucide-react';
 import { Language } from '../types/institution';
-import { IMAGES, LEADERSHIP_MESSAGE, UI_COPY } from '../data/institutionData';
+import { LEADERSHIP_MESSAGE, UI_COPY } from '../data/institutionData';
 import { SafeImage } from './SafeImage';
 
 interface LeadershipMessageSectionProps {
@@ -25,8 +25,8 @@ export const LeadershipMessageSection: React.FC<LeadershipMessageSectionProps> =
           {/* Official Director Portrait */}
           <div className="lg:col-span-4 bg-[#03409B]/5 relative min-h-[340px] flex flex-col justify-end">
             <SafeImage
-              src={IMAGES.directorPortrait}
-              alt={LEADERSHIP_MESSAGE.signOff.title[lang]}
+              src="/assets/aistudio/Khov-Makara-300x300_d1db893e.jpg"
+              alt={LEADERSHIP_MESSAGE.signOff.name[lang]}
               className="w-full h-full lg:absolute lg:inset-0 object-cover object-top"
             />
             <div className="relative z-10 lg:mt-auto p-6 bg-gradient-to-t from-[#021B44]/95 via-[#021B44]/75 to-transparent text-white">
@@ -66,9 +66,6 @@ export const LeadershipMessageSection: React.FC<LeadershipMessageSectionProps> =
                   {LEADERSHIP_MESSAGE.signOff.title[lang]}
                 </p>
               </div>
-              <p className="text-xs font-medium text-[#263449]/60 tabular-nums">
-                {LEADERSHIP_MESSAGE.signOff.date[lang]}
-              </p>
             </div>
           </div>
         </div>

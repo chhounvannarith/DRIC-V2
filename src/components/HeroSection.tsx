@@ -1,7 +1,7 @@
 import React from 'react';
 import { ArrowRight, BookOpenCheck } from 'lucide-react';
 import { Language } from '../types/institution';
-import { IMAGES, UI_COPY } from '../data/institutionData';
+import { UI_COPY } from '../data/institutionData';
 import { SafeImage } from './SafeImage';
 
 interface HeroSectionProps {
@@ -21,7 +21,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ lang }) => {
         {/* Background Institutional Photograph */}
         <div className="absolute inset-0">
           <SafeImage
-            src={IMAGES.heroCampus}
+            src="/assets/aistudio/tg_image_2082935587_0eca0e1f.png"
             alt={UI_COPY.orgName[lang]}
             className="w-full h-full object-cover object-center"
           />

@@ -86,13 +86,9 @@ export const ResearchProjectsSection: React.FC<ResearchProjectsSectionProps> = (
                       </td>
 
                       <td className="py-5 px-6">
-                        <p className="text-sm text-[#263449]/85 leading-relaxed mb-3">
+                        <p className="text-sm text-[#263449]/85 leading-relaxed">
                           {project.summary[lang]}
                         </p>
-                        <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#C71511] group-hover:text-[#03409B] transition-colors">
-                          <span>{UI_COPY.sections.research.viewDetails[lang]}</span>
-                          <ArrowRight className="w-3.5 h-3.5" />
-                        </span>
                       </td>
                     </tr>
                   );

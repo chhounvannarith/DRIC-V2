@@ -102,7 +102,7 @@ export const UI_COPY = {
     },
     about: {
       kicker: { en: '01 · Center for Defense Research and Innovation (M.S.K.)', km: '១. មជ្ឈមណ្ឌលស្រាវជ្រាវនិងនវានុវត្តន៍ការពារជាតិ (ម.ស.ក.)' },
-      title: { en: 'About Us', km: 'អំពីយើងខ្ញុំ' },
+      title: { en: 'About M.S.K.', km: 'អំពី ម.ស.ក' },
       subtitle: {
         en: 'Advancing technological capability, research infrastructure, and human capital for national defense innovation.',
         km: 'លើកកម្ពស់សមត្ថភាពបច្ចេកវិទ្យា ហេដ្ឋារចនាសម្ព័ន្ធស្រាវជ្រាវ និងមូលធនមនុស្ស ដើម្បីគាំទ្រដល់ប្រព័ន្ធនវានុវត្តន៍ការពារជាតិ។',
@@ -766,8 +766,8 @@ export const LEADERSHIP_MESSAGE = {
   ],
   signOff: {
     name: {
-      en: '[Name and Rank / Position of Leadership]',
-      km: '[ឈ្មោះ និងឋានន្តរសក្តិ/តួនាទីរបស់ថ្នាក់ដឹកនាំ]',
+      en: 'H.E. Khov Makara',
+      km: 'ឯកឧត្តម ខូវ មករា',
     },
     title: {
       en: 'Director, Center for Defense Research and Innovation (M.S.K.)',

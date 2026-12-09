@@ -65,12 +65,14 @@ export const VisionMissionSection: React.FC<VisionMissionSectionProps> = ({ lang
           {/* ១. ចក្ខុវិស័យ */}
           <article className="lg:col-span-5 rounded-xl brand-gradient-bg text-white p-7 sm:p-9 flex flex-col justify-between shadow-sm">
             <div>
-              <div className="w-12 h-12 rounded-xl bg-white/15 border border-white/25 flex items-center justify-center mb-6">
-                <Eye className="w-6 h-6 text-white" />
+              <div className="flex items-center gap-3 mb-4">
+                <div className="w-12 h-12 rounded-xl bg-white/15 border border-white/25 flex items-center justify-center shrink-0">
+                  <Eye className="w-6 h-6 text-white" />
+                </div>
+                <h3 className="text-xl sm:text-2xl font-bold text-white leading-snug">
+                  {lang === 'en' ? '1. Vision' : '១. ចក្ខុវិស័យ'}
+                </h3>
               </div>
-              <h3 className="text-xl sm:text-2xl font-bold text-white leading-snug mb-4">
-                {lang === 'en' ? '1. Vision' : '១. ចក្ខុវិស័យ'}
-              </h3>
               <p className="text-sm sm:text-base text-white/95 leading-relaxed">
                 {visionText[lang]}
               </p>

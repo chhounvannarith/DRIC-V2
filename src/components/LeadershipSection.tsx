@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Building, ChevronRight, Users } from 'lucide-react';
+import { Building, ChevronRight } from 'lucide-react';
 import { Language } from '../types/institution';
 import { DEPARTMENTS, LEADERSHIP, UI_COPY } from '../data/institutionData';
 import { LeadershipMonogramFrame } from './InstitutionalEmblem';
@@ -44,18 +44,6 @@ export const LeadershipSection: React.FC<LeadershipSectionProps> = ({ lang }) =>
             >
               <Building className="w-4 h-4" />
               <span>{UI_COPY.sections.leadership.chartTab[lang]}</span>
-            </button>
-            <button
-              type="button"
-              role="tab"
-              aria-selected={view === 'profiles'}
-              onClick={() => setView('profiles')}
-              className={`px-4 py-2 text-xs sm:text-sm font-semibold rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer flex items-center gap-2 ${
-                view === 'profiles' ? 'bg-[#03409B] text-white' : 'text-[#263449]/80 hover:text-[#03409B]'
-              }`}
-            >
-              <Users className="w-4 h-4" />
-              <span>{UI_COPY.sections.leadership.profilesTab[lang]}</span>
             </button>
           </div>
         </div>
